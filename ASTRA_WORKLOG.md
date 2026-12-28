@@ -116,3 +116,13 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 方向复查记录：`Astra/WORKFLOWS/2026-12-28_01_global-foundation-direction-review.txt`。
 - 当前最值得讨论的候选方向：建筑与劳动力基础。现有 Recipe/Industry 生产已存在，但 workforce 仍是 metadata，没有实际建筑就业关系；这会阻塞生产能力、工资与建筑条件等后续闭环。
 - 本轮未执行本地 Node tests/build，未进行 Windows GUI 验收；下一项施工方向等待用户确认。
+
+## Pops 总体目标与社会关系/统计维度讨论（2026-12-28）
+
+- 用户确认：Pops 的储存、统计、更新性能为第一优先级；可拓展性与可持续维护为第二优先级；玩法目标是最终支撑与 Victoria 3 相近深度的社会模拟。
+- 该目标要求相近的玩法能力，不要求复刻 V3 内部数据结构；不得因为聚合人口而预先放弃社会模拟，也不得默认所有属性组合永久拆分为独立 Pop Group。
+- 讨论概念：人口统计维度描述群组内部属性分布；社会关系描述群组/明确人口份额与建筑、所有权、政治组织、地点等实体的联系。职业、财富、阶级等可能同时有统计层与关系/派生层，具体边界仍未决定。
+- 参考专题：[Pops：性能优先与社会模拟深度](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/Pops%EF%BC%9A性能优先与社会模拟深度.txt)；V3官方参考包括 Dev Diary #57（建筑就业、工资、所有权、政治力量）、#56（文化/宗教）、#6（Interest Groups）。
+- 本次未批准具体人口字段、关系数据结构、建筑/劳动力实现或代码施工。下一阶段按职业/就业、财富/经济关系、阶级/所有权、政治组织支持等具体场景逐项讨论。
+- 工作流：Astra/WORKFLOWS/2026-12-28_02_pops-performance-and-social-simulation-research.txt。
+- 2026-12-28_01 基线文档提交 [72f634c](https://github.com/Sakurefa/test-game/commit/72f634c997493b6b5569c87ba69aad3c9eec42f7) 的 CI [52249381238](https://github.com/Sakurefa/test-game/actions/runs/52249381238) 已成功；本轮文档提交后的 CI 尚待触发/确认。本轮未执行本地测试或 Windows GUI 验收。

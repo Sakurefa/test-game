@@ -116,6 +116,18 @@ The existing `colony.population.delta` effect remains compatible: positive delta
 
 - Electron storage accepts schema 1–9 for reads and only schema 9 for new writes; main-process loading migrates legacy saves before activation.
 
+
+12. POPULATION PERFORMANCE AND SOCIAL-SIMULATION GOAL (2026-12-28)
+------------------------------------------------------------------
+- User-confirmed priority: Pop storage, statistics and updates performance comes first; extensibility and long-term maintainability come second.
+- Gameplay target: content design should ultimately support social-simulation depth comparable to Victoria 3. This is a gameplay-capability target, not a requirement to copy V3's internal Pop data structure.
+- Do not use performance simplification as a reason to pre-emptively discard class, profession, wealth, employment, ownership, culture, religion, political organization or social mobility gameplay. Conversely, do not permanently split every possible attribute combination into its own Pop Group merely to represent every intersection.
+- Keep Pop Group as the authoritative population-count carrier. Social relationships must not create a second population ledger. Population shares in relationships need explicit provenance and headcount conservation.
+- For design discussion, distinguish population statistical dimensions (aggregate distributions within a Pop Group) from social relations (links between a group or explicit population share and buildings, ownership, political organizations, locations or other entities). This is a conceptual distinction, not an approved concrete data structure.
+- A concept may have both layers: profession composition is a population statistic; allocation of workers to specific buildings is an employment relation. Wealth tiers may be a population distribution; wage payment and profit distribution are economic relations. Class representation/derivation remains open.
+- Never infer joint population by multiplying independent marginal distributions. Exact cross-dimensional gameplay requires explicit supported joint data or justified group subdivision.
+- Next discussion: determine the boundary through concrete gameplay scenarios; no code/data schema or building/labor implementation is approved by this decision alone.
+
 END
 
 

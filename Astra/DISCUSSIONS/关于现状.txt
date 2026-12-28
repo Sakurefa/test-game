@@ -112,3 +112,16 @@
 硬边界不变：AK 原则、MOD 化原则并列最高；Engine 只实现通用机制，mods/core 是必需的基线游戏内容 Mod。人口群体数量是权威人口记录，独立维度不能相乘推断联合人口。Core 当前仍使用殖民地总人口聚合 Need，没有真实种族人口构成或群体级 Need 消费者。未决的 Need 规则和分配政策不得由 Engine 或测试夹具擅自决定。
 
 本次交接工作流：Astra/WORKFLOWS/2026-11-23_13_global-foundation-roadmap-handoff.txt。
+
+
+## 2026-12-28：暂停后重新核对全局地基方向
+
+- 当前 main 文档快照为 `eb42d7598135f0c96af7b35e1f4365dfc5dabe66`；本轮方向复查记录见 `Astra/WORKFLOWS/2026-12-28_01_global-foundation-direction-review.txt`。
+- 最新 CI [45166350036](https://github.com/Sakurefa/test-game/actions/runs/45166350036) 为 250/251，唯一失败是 Core Needs Hook 在经济存档恢复测试中超过 50ms；前一源码 CI [45163818200](https://github.com/Sakurefa/test-game/actions/runs/45163818200) 为 251/251。不得直接放宽 Hook 时限代替排查。
+- 生产/商品已有 Commodity、Recipe、库存、Core 周度生产；但当前 Industry 仍嵌在 Colony 中，Recipe 的 workforce 只是 metadata，没有独立建筑就业和真实劳动力数据。
+- 人口群体、Tag/Need Rule 需求行与共享库存执行基础已有；Core 仍使用殖民地总人口聚合 Need，正式重叠/unknown/短缺政策未定。
+- 金融账本、账户转账、市场报价已有；订单/成交/清算/购买力/工资流尚未形成完整闭环。
+- 星系拓扑、静态贸易路线、舰队/船型定义已有；路线执行、在途货物、运输调度、能源供给/储能/传输尚缺。
+- Faction、Fleet、War 静态内容和部分战争时间线/状态效果已有；舰队行动、补给、战斗结算与政治控制变化尚未形成闭环。
+- 候选方向建议：先讨论最小的建筑实例与 Pop Group 就业分配关系。就业关系必须引用权威人口群体，不得创建第二人口账本；工资、市场、完整生产能力留待后续消费者明确后再扩展。
+- 本轮为审视和建议，不构成代码施工授权；本地测试/构建未执行，Windows GUI 未验收。

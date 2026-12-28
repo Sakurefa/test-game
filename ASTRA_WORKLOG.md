@@ -159,3 +159,17 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 工作流：Astra/WORKFLOWS/2026-12-28_04_building-production-line-design.txt。
 - 本轮五个文档文件的内容提交：[fbfe010](https://github.com/Sakurefa/test-game/commit/fbfe0104619a0437ab9934a34574528f2be03571)，以初始基线为父提交；相对基线仅包含上述五个 Astra 文档变更，未改动源码或删除其他仓库文件。该提交未发现 GitHub Actions push run，combined status 为空，不声称 CI 通过。
 - 本轮仅更新设计文档；未改源码/Mod/Schema/API/测试，未运行本地 Node tests/build。基线 CI [52280455269](https://github.com/Sakurefa/test-game/actions/runs/52280455269) 成功，但不代表本轮文档提交已通过 CI；Windows GUI 验收仍未完成。
+
+
+## 2026-12-28：商品与储存机制设计交接（当前继续方向）
+
+- 当前仓库基线：main / `1358484dac5ccbf7a0db6c6e3514066ef29476fe`（Electron runtime dependency sync）。该 commit 的 combined status 未返回状态项；不据此宣称 CI 成功。本轮文档提交后的 CI 尚待检查。
+- 用户确认 Commodity 是唯一资源身份，不建立 Resource 上位体系；生产线输入/商品输出使用 Commodity ID。库存需求、过期、建筑内外流通、市场准入、跨市场贸易等属性独立组合。无库存需求/无市场资格的商品不必进入相应循环。
+- 电力可采用 Commodity 身份但仍需功率、持续供给、容量、储能等专门语义；科研点数可作为不进入市场的 Commodity。
+- 数值使用无现实单位纯数字体系；用户提出内部尺度 0.0001，显示层采用可扩展中文大数单位。具体内部数值表示由技术侧决定，显示缩放不得改变计算/库存。
+- 储存是建筑通过生产线投入劳动力与运力执行的经济活动。存入建筑库存的商品暂时退出普通市场可交易供应；释放生产线可交付到 Mod 配置目标。生产线输出目标可由 Mod 配置，Engine 负责通用合法性检查、交付和结果记录。
+- 四种库存位置（建筑/公共/市场可交易/运输中）目前只是分析模型，不是已批准的固定 Schema。商品保存/损耗、库存权威归属、市场有效供应口径、容量/吞吐、所有权/租赁仍未决定。
+- 下一步策略：先研究商品保存特性与仓储环境/维护投入的组合；再明确库存位置与市场有效供应边界；继而讨论容量/吞吐及流通/交付契约。只有真实且不可兼容的权衡才向用户提问；低风险正向扩展和技术细节由 Astra 自行决定。当前是设计讨论，不是代码施工授权。
+- 设计专题：Astra/DISCUSSIONS/经济系统设计.txt；当前状态：Astra/DISCUSSIONS/关于现状.txt；继续策略：Astra/DISCUSSIONS/关于接下来的工作.txt。
+- 最新工作流：Astra/WORKFLOWS/2026-12-28_05_commodity-and-storage-design-handoff.txt。
+- 本轮只改 Astra 文档；未改源码、Mod、Schema、API、Renderer 或测试；未运行本地 Node tests/build；Windows GUI 验收不适用于本轮文档更新，用户设备游戏验收仍未完成。

@@ -173,3 +173,5 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 设计专题：Astra/DISCUSSIONS/经济系统设计.txt；当前状态：Astra/DISCUSSIONS/关于现状.txt；继续策略：Astra/DISCUSSIONS/关于接下来的工作.txt。
 - 最新工作流：Astra/WORKFLOWS/2026-12-28_05_commodity-and-storage-design-handoff.txt。
 - 本轮只改 Astra 文档；未改源码、Mod、Schema、API、Renderer 或测试；未运行本地 Node tests/build；Windows GUI 验收不适用于本轮文档更新，用户设备游戏验收仍未完成。
+
+- 文档交接提交：最新 HEAD [7ab9aa5](https://github.com/Sakurefa/test-game/commit/7ab9aa5eb3a8d9962b7d953ab2ace18648657b15)。对应 GitHub Actions push run [52296591440](https://github.com/Sakurefa/test-game/actions/runs/52296591440) 在最后检查时为 pending；combined status 未提供独立状态项，暂不声称 CI 通过。

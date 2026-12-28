@@ -271,3 +271,22 @@ END
 - Labor, services, electricity, transport and materials are all possible production inputs. Their internal/external circulation, market access, inter-market trade, storage and expiry are separate composable properties; exact fields and semantics remain open.
 - Engine may provide only confirmed generic production-line execution, input/output settlement, relationship handling and resource-flow mechanisms. Mods define buildings, lines, production methods, resource types/properties, idle methods and balance. No concrete Schema/API or code implementation has been approved.
 - Topic discussion: Astra/DISCUSSIONS/建筑生产线与生产方式设计.txt. Related population/employment boundary: Astra/DISCUSSIONS/Pops：性能优先与社会模拟深度.txt.
+
+
+9. COMMODITY / RESOURCE SYSTEM — CONFIRMED DESIGN DIRECTION (2026-12-28)
+-----------------------------------------------------------------------
+- Commodity is the unified resource identity. Do not introduce a separate Resource supertype above Commodity. Production-line inputs and commodity outputs reference stable Commodity IDs.
+- Unified identity does not imply identical behavior. Storage, expiry, building-internal circulation, building-external circulation, market admission, cross-market trade and other applicable capabilities/rules are independent dimensions, not mutually exclusive resource classes. Concrete commodity definitions and behavior remain Mod-owned.
+- A commodity need not create an ordinary stock record when no inventory is required, and need not enter market quotation/settlement when it is not market-eligible.
+- Electricity may use Commodity identity while still requiring distinct power/supply/capacity/storage/transport semantics; research points may be Commodities without market admission. Do not force every Commodity through every inventory or market loop.
+- Numerical values use a unitless common scale. The user's stated internal starting scale is 0.0001; display uses expandable Chinese large-number units (万、百万、千万、亿、百亿、千亿……). Display scaling must never alter stored/calculated values. Internal numeric representation and precision strategy are an implementation decision for Astra, not a question to return to the user.
+- Storage is an economic building mechanism, not an intrinsic universal property that automatically makes every commodity stockpile-able. A storage building uses production lines, labor and transport capacity to move goods into/out of its own inventory. Stored goods temporarily leave ordinary market-available supply until released.
+- A production line's output destination may be configured by the Mod. The Engine should provide generic delivery to a valid configured destination, with necessary legality checks and outcome records. Do not ask again whether configurable destinations are allowed; this was accepted as a beneficial capability without a meaningful downside.
+- Keep current design proposals distinct from confirmed decisions. In particular, a four-location inventory taxonomy, storage preservation model, building ownership/lease model and complete market clearing rules are not yet approved merely because they are useful analysis models.
+
+10. DESIGN DISCUSSION QUESTIONING RULE (RECONFIRMED 2026-12-28)
+-----------------------------------------------------------------
+- Ask the user to decide only when there is a genuine tradeoff with meaningful consequences. Before asking, inspect current Astra records and relevant code/reference material, then determine whether the apparent alternatives can be composed or whether one option is plainly beneficial without material downside.
+- For plainly beneficial extensibility or implementation details with no meaningful downside, choose a simple reasonable design and proceed; do not turn them into confirmation questions.
+- Technical implementation choices belong to Astra unless they materially change user-facing behavior or established design direction.
+- A proposal, reference-game mechanic or assistant inference must never be recorded as a user-approved decision.

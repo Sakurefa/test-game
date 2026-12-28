@@ -146,3 +146,16 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 本轮只更新 Astra 文档；没有修改游戏源码、Mod 内容、存档 Schema、Engine API 或测试。未运行本地 Node tests/build。初始基线 CI [52275302225](https://github.com/Sakurefa/test-game/actions/runs/52275302225) 为 success，但不代表本轮文档提交已通过 CI；新提交 CI 尚待检查。Windows GUI 验收不适用于本轮纯文档讨论，用户设备游戏验收仍未完成。
 - 下一阶段建议讨论劳动力资源的定义粒度，以及建筑直接雇佣与消耗本地劳动力的组合边界；这只是讨论入口，不是已批准实现任务。
 
+
+
+## 建筑生产线与生产方式设计讨论（2026-12-28）
+
+- 用户确认：建筑是否需要雇员、劳动力或服务，由生产线当前生产方式的输入定义；建筑不另设固定雇员需求属性。
+- 生产线由生产方式定义多种输入与输出；输出可为商品或科研点数等非商品结果。内部产线输出可满足同建筑其他产线输入，已满足部分不再向市场重复采购。
+- 生产线需要独立/前置/连锁关系；生产线始终具有生效生产方式，停止主要生产通过切换闲置方式实现。自动连锁防止疏忽造成的不合理亏损，但玩家可手动覆盖并主动承担浪费/亏损。
+- 自动化建筑通常仍可能需要维护/运营劳动力或服务；极先进技术可定义完全不需知性体服务的生产方式。
+- 专题：[Astra/DISCUSSIONS/建筑生产线与生产方式设计.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/%E5%BB%BA%E7%AD%91%E7%94%9F%E4%BA%A7%E7%BA%BF%E4%B8%8E%E7%94%9F%E4%BA%A7%E6%96%B9%E5%BC%8F%E8%AE%BE%E8%AE%A1.txt)。
+- Pops/就业边界同步清理旧的“永久保留前一职业”错误表述，并链接上述专题。
+- 工作流：Astra/WORKFLOWS/2026-12-28_04_building-production-line-design.txt。
+- 本轮五个文档文件的内容提交：[4b14ddf](https://github.com/Sakurefa/test-game/commit/4b14ddf583628e65cf56da2380210f5153e94d6b)；该提交相对基线仅包含上述五个 Astra 文档变更，未改动源码或删除其他仓库文件。该提交未发现 GitHub Actions push run，combined status 为空，不声称 CI 通过。
+- 本轮仅更新设计文档；未改源码/Mod/Schema/API/测试，未运行本地 Node tests/build。基线 CI [52280455269](https://github.com/Sakurefa/test-game/actions/runs/52280455269) 成功，但不代表本轮文档提交已通过 CI；Windows GUI 验收仍未完成。

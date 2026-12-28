@@ -157,5 +157,5 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 专题：[Astra/DISCUSSIONS/建筑生产线与生产方式设计.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/%E5%BB%BA%E7%AD%91%E7%94%9F%E4%BA%A7%E7%BA%BF%E4%B8%8E%E7%94%9F%E4%BA%A7%E6%96%B9%E5%BC%8F%E8%AE%BE%E8%AE%A1.txt)。
 - Pops/就业边界同步清理旧的“永久保留前一职业”错误表述，并链接上述专题。
 - 工作流：Astra/WORKFLOWS/2026-12-28_04_building-production-line-design.txt。
-- 本轮五个文档文件的内容提交：[4b14ddf](https://github.com/Sakurefa/test-game/commit/4b14ddf583628e65cf56da2380210f5153e94d6b)；该提交相对基线仅包含上述五个 Astra 文档变更，未改动源码或删除其他仓库文件。该提交未发现 GitHub Actions push run，combined status 为空，不声称 CI 通过。
+- 本轮五个文档文件的内容提交：[fbfe010](https://github.com/Sakurefa/test-game/commit/fbfe0104619a0437ab9934a34574528f2be03571)，以初始基线为父提交；相对基线仅包含上述五个 Astra 文档变更，未改动源码或删除其他仓库文件。该提交未发现 GitHub Actions push run，combined status 为空，不声称 CI 通过。
 - 本轮仅更新设计文档；未改源码/Mod/Schema/API/测试，未运行本地 Node tests/build。基线 CI [52280455269](https://github.com/Sakurefa/test-game/actions/runs/52280455269) 成功，但不代表本轮文档提交已通过 CI；Windows GUI 验收仍未完成。

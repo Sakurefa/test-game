@@ -106,3 +106,13 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 工程边界：继续遵守 AK 原则与 MOD 化原则；Engine 只做通用机制，Core 是 mods/core 下的必需内容 Mod。所有具体规则、内容 ID、数值和平衡由 Mod 定义。审视和建议不等于施工授权；没有用户确认，不实现某一方向，也不把测试夹具策略提升为正式游戏政策。
 
 本次交接记录：Astra/WORKFLOWS/2026-11-23_13_global-foundation-roadmap-handoff.txt。
+
+
+## 重新启动：全局地基方向复查（2026-12-28）
+
+- 当前文档基线：`fdfd7d9c660ebbed5cd5c55e50fb12550f71c5b1`。
+- 最新源码仍为此前的 Engine / Mod 基线；本轮未改动游戏源码。
+- 最新 CI [45166350036](https://github.com/Sakurefa/test-game/actions/runs/45166350036) 失败：250/251，Core `core.simulation.needs` Hook 在经济存档恢复测试中超过 50ms；前一源码 CI [45163818200](https://github.com/Sakurefa/test-game/actions/runs/45163818200) 为 251/251 成功。
+- 方向复查记录：`Astra/WORKFLOWS/2026-12-28_01_global-foundation-direction-review.txt`。
+- 当前最值得讨论的候选方向：建筑与劳动力基础。现有 Recipe/Industry 生产已存在，但 workforce 仍是 metadata，没有实际建筑就业关系；这会阻塞生产能力、工资与建筑条件等后续闭环。
+- 本轮未执行本地 Node tests/build，未进行 Windows GUI 验收；下一项施工方向等待用户确认。

@@ -138,6 +138,11 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 建筑配方的产出不限于商品，也可以是海军兵力等其他系统结果。Engine 提供通用转换机制，建筑、职业需求、配方、政策与效率由 Mod 定义。
 - 专题讨论：[Pops：性能优先与社会模拟深度](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/Pops%EF%BC%9A性能优先与社会模拟深度.txt)。
 - 工作流：[2026-12-28_03_employment-and-labor-production-design.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/WORKFLOWS/2026-12-28_03_employment-and-labor-production-design.txt)。
+
+- 同步更正旧工作流 [2026-12-28_02_pops-performance-and-social-simulation-research.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/WORKFLOWS/2026-12-28_02_pops-performance-and-social-simulation-research.txt)：明确旧“保留前一职业”记录已被用户澄清并取代。
+- 本轮文档变更提交：工作记忆 `c9ce2c0`；专题讨论 `7da3dbc`；新工作流 `5db09b1`；索引 `a234758`；旧工作流更正 `ffd281d`。最新已知 HEAD 为 `ffd281d8f875ab798200b951d02634ae8ed940f9`。
+- 最新文档提交未发现对应 GitHub Actions push run，combined status 为空；不声称本轮 CI 通过。初始基线 CI 仍为 success。
+
 - 本轮只更新 Astra 文档；没有修改游戏源码、Mod 内容、存档 Schema、Engine API 或测试。未运行本地 Node tests/build。初始基线 CI [52275302225](https://github.com/Sakurefa/test-game/actions/runs/52275302225) 为 success，但不代表本轮文档提交已通过 CI；新提交 CI 尚待检查。Windows GUI 验收不适用于本轮纯文档讨论，用户设备游戏验收仍未完成。
 - 下一阶段建议讨论劳动力资源的定义粒度，以及建筑直接雇佣与消耗本地劳动力的组合边界；这只是讨论入口，不是已批准实现任务。
 

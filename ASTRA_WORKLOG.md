@@ -126,3 +126,14 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 本次未批准具体人口字段、关系数据结构、建筑/劳动力实现或代码施工。下一阶段按职业/就业、财富/经济关系、阶级/所有权、政治组织支持等具体场景逐项讨论。
 - 工作流：Astra/WORKFLOWS/2026-12-28_02_pops-performance-and-social-simulation-research.txt。
 - 2026-12-28_01 基线文档提交 [72f634c](https://github.com/Sakurefa/test-game/commit/72f634c997493b6b5569c87ba69aad3c9eec42f7) 的 CI [52249381238](https://github.com/Sakurefa/test-game/actions/runs/52249381238) 已成功；本轮文档提交后的 CI 尚待触发/确认。本轮未执行本地测试或 Windows GUI 验收。
+
+
+### 2026-12-28：职业经历要求补充（延续 Pops 讨论 02）
+
+- 用户进一步明确：职业变化后必须保留前一个职业，能够表达“曾是 XXX”。当前职业、前一职业/职业经历、职业资格/技能、具体建筑就业关系必须分开讨论。
+- 已更新专题讨论 [Pops：性能优先与社会模拟深度](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/Pops%EF%BC%9A性能优先与社会模拟深度.txt)，补充聚合历史职业表达、不同历史职业的人数分布、联合统计约束与未决问题。
+- 已更新工作记忆：保留至少前一职业是持久设计要求；是否保留完整职业历史、如何聚合、是否影响资格仍未决定。不得因此直接引入逐人履历。
+- 已更新工作流 [2026-12-28_02_pops-performance-and-social-simulation-research.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/WORKFLOWS/2026-12-28_02_pops-performance-and-social-simulation-research.txt)。
+- 参考边界：V3公开资料支持职业、就业、资格等机制的区分，但目前没有证据证明V3具备与“曾是 XXX”完全相同的长期前职业字段；此项按Astra自身需求记录。
+- 本次仅更新Astra文档；没有修改游戏源码、Mod内容、存档Schema或Engine API。未运行本地测试/构建；文档提交后的CI尚未确认；Windows GUI验收不适用于本轮文档讨论。
+- 当前文档提交基线：`72f634c997493b6b5569c87ba69aad3c9eec42f7`；本轮专题讨论提交 `e068b1f91a34c261109fbfd1bde7effe80a1db89`，工作记忆提交 `1f446aa8e39df9d8e841653e81d0d562df49a7f2`，工作流提交 `2f051ec5117619e9348213750a68079be1b60eac`。

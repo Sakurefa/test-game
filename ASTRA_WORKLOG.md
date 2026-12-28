@@ -128,12 +128,16 @@ Latest Need integration-test commit: [14477c8](https://github.com/Sakurefa/test-
 - 2026-12-28_01 基线文档提交 [72f634c](https://github.com/Sakurefa/test-game/commit/72f634c997493b6b5569c87ba69aad3c9eec42f7) 的 CI [52249381238](https://github.com/Sakurefa/test-game/actions/runs/52249381238) 已成功；本轮文档提交后的 CI 尚待触发/确认。本轮未执行本地测试或 Windows GUI 验收。
 
 
-### 2026-12-28：职业经历要求补充（延续 Pops 讨论 02）
+### 2026-12-28：就业变动与劳动力生产方向确认
 
-- 用户进一步明确：职业变化后必须保留前一个职业，能够表达“曾是 XXX”。当前职业、前一职业/职业经历、职业资格/技能、具体建筑就业关系必须分开讨论。
-- 已更新专题讨论 [Pops：性能优先与社会模拟深度](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/Pops%EF%BC%9A性能优先与社会模拟深度.txt)，补充聚合历史职业表达、不同历史职业的人数分布、联合统计约束与未决问题。
-- 已更新工作记忆：保留至少前一职业是持久设计要求；是否保留完整职业历史、如何聚合、是否影响资格仍未决定。不得因此直接引入逐人履历。
-- 已更新工作流 [2026-12-28_02_pops-performance-and-social-simulation-research.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/WORKFLOWS/2026-12-28_02_pops-performance-and-social-simulation-research.txt)。
-- 参考边界：V3公开资料支持职业、就业、资格等机制的区分，但目前没有证据证明V3具备与“曾是 XXX”完全相同的长期前职业字段；此项按Astra自身需求记录。
-- 本次仅更新Astra文档；没有修改游戏源码、Mod内容、存档Schema或Engine API。未运行本地测试/构建；文档提交后的CI尚未确认；Windows GUI验收不适用于本轮文档讨论。
-- 当前文档提交基线：`72f634c997493b6b5569c87ba69aad3c9eec42f7`；本轮专题讨论提交 `e068b1f91a34c261109fbfd1bde7effe80a1db89`，工作记忆提交 `1f446aa8e39df9d8e841653e81d0d562df49a7f2`，工作流提交 `2f051ec5117619e9348213750a68079be1b60eac`。
+- 更正上一轮错误记录：用户所说的“曾是 XXX”不是 Pop Group 的永久历史职业属性，而是就业变化发生时供玩家查看的事件上下文。报告应解释来源、去向、人数、原职业/岗位与原因；不要求逐人履历，也不建立第二人口账本。
+- 用户确认两种就业变化处理：被动处理（建筑降级、停用、生产方式改变等导致岗位变化，释放人口直接进入失业池，不自动再就业）；更新处理（事件指派、强制劳役、主动跳槽、劳务派遣等主动安排）。
+- 用户确认劳务所是建筑类型，而非外部管理实体；劳务所、机械体分配场、预备役训练场属于该建筑类型下的不同形式。劳务所自身定义职业需求、工资/补助并吸引 Pops 就业，生产产出为劳动力；其职业需求代理消费劳动力建筑原本需要直接提出的职业需求。
+- 劳务所转换效率通常低于消费劳动力建筑直接雇佣人口的劳动力效率；具体数值/公式未决定。
+- 用户确认劳动力可先作为本地商品，再由建筑配方转换为市场商品，并在同一市场的殖民地之间流通。该流通的是劳动力资源，不是 Pops；劳动力产出无需逐单位追溯到来源 Pop Group。
+- 建筑配方的产出不限于商品，也可以是海军兵力等其他系统结果。Engine 提供通用转换机制，建筑、职业需求、配方、政策与效率由 Mod 定义。
+- 专题讨论：[Pops：性能优先与社会模拟深度](https://github.com/Sakurefa/test-game/blob/main/Astra/DISCUSSIONS/Pops%EF%BC%9A性能优先与社会模拟深度.txt)。
+- 工作流：[2026-12-28_03_employment-and-labor-production-design.txt](https://github.com/Sakurefa/test-game/blob/main/Astra/WORKFLOWS/2026-12-28_03_employment-and-labor-production-design.txt)。
+- 本轮只更新 Astra 文档；没有修改游戏源码、Mod 内容、存档 Schema、Engine API 或测试。未运行本地 Node tests/build。初始基线 CI [52275302225](https://github.com/Sakurefa/test-game/actions/runs/52275302225) 为 success，但不代表本轮文档提交已通过 CI；新提交 CI 尚待检查。Windows GUI 验收不适用于本轮纯文档讨论，用户设备游戏验收仍未完成。
+- 下一阶段建议讨论劳动力资源的定义粒度，以及建筑直接雇佣与消耗本地劳动力的组合边界；这只是讨论入口，不是已批准实现任务。
+

@@ -66,6 +66,7 @@ Need baskets, substitutions, affordability, labor, wages, market clearing, stock
 - Governing distinction: groups are simulation entities; individuals are narrative entities.
 - Named characters may exist for events or unique roles, but must not create individual household/economic simulation or be double-counted in population.
 - Dimensions such as class, profession, wealth, species, subspecies and capability are independently extensible and Mod-defined.
+- Profession changes must not erase the previous profession: population design must preserve at least the immediately preceding profession as historical information (for example, “formerly a miner”). The aggregation, retention depth and relation to qualifications remain open; this does not authorize per-person career histories.
 - Never infer intersection ratios by multiplying independent marginal proportions; avoid automatic full cross-products.
 - Effects use explicit source, target, operation and value where applicable. Temporary effects use separate triggers; process due triggers rather than rescanning all historical effects.
 - Current approved Mod Effects are immediate state mutations, not active/source-tracked/reversible modifier instances. A later Trigger expiry cannot safely undo a clamped delta or distinguish overlapping changes. The agreed Trigger-driven expiry model therefore remains a future lifecycle mechanism, not a capability already provided by the current Effect whitelist.
